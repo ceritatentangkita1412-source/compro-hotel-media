@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="id">
+    <head>
+        <meta charset="utf-8">
+        <title>ROYAL HOTEL | Reservasi Kamar & Pemesanan Online</title>
+        <meta content="width=device-width, initial-scale=1.0" name="viewport">
+        <meta content="reservasi hotel, booking kamar royal hotel, pesan kamar hotel, penginapan mewah, ketersediaan kamar" name="keywords">
+        <meta content="Lakukan reservasi kamar di Royal Hotel dengan mudah dan aman. Nikmati proses pemesanan yang efisien dan dapatkan penawaran terbaik untuk pengalaman menginap Anda." name="description">
+
+        <link href="img/favicon.ico" rel="icon">
+        <link href="img/apple-favicon.png" rel="apple-touch-icon">
+
+        <link href="https://fonts.googleapis.com/css?family=Montserrat:100,200,300,400,500,600,700,800,900" rel="stylesheet"> 
+
+        <link href="vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+        <link href="vendor/font-awesome/css/font-awesome.min.css" rel="stylesheet">
+        <link href="vendor/slick/slick.css" rel="stylesheet">
+        <link href="vendor/slick/slick-theme.css" rel="stylesheet">
+        <link href="vendor/tempusdominus/css/tempusdominus-bootstrap-4.min.css" rel="stylesheet" />
+
+        <link href="css/hover-style.css" rel="stylesheet">
+        <link href="css/style.css" rel="stylesheet">
+    </head>
+
+    <body>
+        <header id="header">
+            <a href="index.html" class="logo"><img src="img/logo.jpg" alt="Logo Royal Hotel"></a>
+            <div class="phone"><i class="fa fa-phone"></i>+62 811 2345 6789</div>
+            <div class="mobile-menu-btn"><i class="fa fa-bars"></i></div>
+            <nav class="main-menu top-menu">
+                <ul>
+                    <li><a href="index.html">Beranda</a></li>
+                    <li><a href="about.html">Tentang Kami</a></li>
+                    <li><a href="room.html">Kamar & Suite</a></li>
+                    <li><a href="amenities.html">Fasilitas</a></li>
+                    <li class="active"><a href="booking.html">Reservasi</a></li>
+                    <li><a href="login.html">Masuk / Daftar</a></li>
+                    <li><a href="contact.html">Hubungi Kami</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <!-- Header Section End -->
+
+        <!-- Search Section Start -->
+        <div id="search">
+            <div class="container">
+                <div class="form-row">
+                    <div class="control-group col-md-3">
+                        <label>Check-In</label>
+                        <div class="form-group">
+                            <div class="input-group date" id="date-3" data-target-input="nearest">
+                                <input type="text" class="form-control datetimepicker-input" data-target="#date-3" placeholder="Pilih Tanggal"/>
+                                <div class="input-group-append" data-target="#date-3" data-toggle="datetimepicker">
+                                    <div class="input-group-text"><i class="fa fa-calendar"></i></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="control-group col-md-3">
+                        <label>Check-Out</label>
+                        <div class="form-group">
+                            <div class="input-group date" id="date-4" data-target-input="nearest">
+                                <input type="text" class="form-control datetimepicker-input" data-target="#date-4" placeholder="Pilih Tanggal"/>
+                                <div class="input-group-append" data-target="#date-4" data-toggle="datetimepicker">
+                                    <div class="input-group-text"><i class="fa fa-calendar"></i></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="control-group col-md-3">
+                        <div class="form-row">
+                            <div class="control-group col-md-6">
+                                <label>Dewasa</label>
+                                <select class="custom-select">
+                                    <option selected>0</option>
+                                    <option value="1">1</option>
+                                    <option value="2">2</option>
+                                    <option value="3">3</option>
+                                    <option value="4">4</option>
+                                    <option value="5">5</option>
+                                    <option value="6">6</option>
+                                    <option value="7">7</option>
+                                    <option value="8">8</option>
+                                    <option value="9">9</option>
+                                    <option value="10">10</option>
+                                </select>
+                            </div>
+                            <div class="control-group col-md-6 kid">
+                                <label>Anak-anak</label>
+                                <select class="custom-select">
+                                    <option selected>0</option>
+                                    <option value="1">1</option>
+                                    <option value="2">2</option>
+                                    <option value="3">3</option>
+                                    <option value="4">4</option>
+                                    <option value="5">5</option>
+                                    <option value="6">6</option>
+                                    <option value="7">7</option>
+                                    <option value="8">8</option>
+                                    <option value="9">9</option>
+                                    <option value="10">10</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="control-group col-md-3">
+                        <button class="btn btn-block">Cari Kamar</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Search Section End -->
+        
+        <!-- Booking Section Start -->
+        <div id="booking">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Reservasi Kamar</h2>
+                    <p>
+                        Proses reservasi di Royal Hotel dirancang untuk memberikan kemudahan dan efisiensi waktu Anda. Kami menjamin kerahasiaan data pribadi Anda melalui sistem infrastruktur digital yang aman dan terpercaya. Silakan lengkapi detail perjalanan Anda di bawah ini.
+                    </p>
+                </div>
+                <div class="row">
+                    <div class="col-12">
+                        <div class="booking-form">
+                            <div id="success"></div>
+                            <form name="sentMessage" id="bookingForm" novalidate="novalidate">
+                                <div class="form-row">
+                                    <div class="control-group col-sm-6">
+                                        <label>Nama Depan</label>
+                                        <input type="text" class="form-control" id="fname" placeholder="Cth. Budi" required="required" data-validation-required-message="Mohon masukkan nama depan Anda" />
+                                        <p class="help-block text-danger"></p>
+                                    </div>
+                                    <div class="control-group col-sm-6">
+                                        <label>Nama Belakang</label>
+                                        <input type="text" class="form-control" id="lname" placeholder="Cth. Santoso" required="required" data-validation-required-message="Mohon masukkan nama belakang Anda" />
+                                        <p class="help-block text-danger"></p>
+                                    </div>
+                                </div>
+                                <div class="form-row">
+                                    <div class="control-group col-sm-6">
+                                        <label>Nomor Handphone / WhatsApp</label>
+                                        <input type="text" class="form-control" id="mobile" placeholder="Cth. +62 811 2345 6789" required="required" data-validation-required-message="Mohon masukkan nomor telepon aktif Anda" />
+                                        <p class="help-block text-danger"></p>
+                                    </div>
+                                    <div class="control-group col-sm-6">
+                                        <label>Email Terdaftar</label>
+                                        <input type="email" class="form-control" id="email" placeholder="Cth. nama@email.com" required="required" data-validation-required-message="Mohon masukkan alamat email Anda" />
+                                        <p class="help-block text-danger"></p>
+                                    </div>
+                                </div>
+                                <div class="form-row">
+                                    <div class="control-group col-sm-6">
+                                        <label>Tanggal Check-In</label>
+                                        <input type="text" class="form-control datetimepicker-input" id="date-1" data-toggle="datetimepicker" data-target="#date-1" placeholder="DD/MM/YYYY" required="required" data-validation-required-message="Mohon pilih tanggal kedatangan Anda"/>
+                                        <p class="help-block text-danger"></p>
+                                    </div>
+                                    <div class="control-group col-sm-6">
+                                        <label>Tanggal Check-Out</label>
+                                        <input type="text" class="form-control datetimepicker-input" id="date-2" data-toggle="datetimepicker" data-target="#date-2" placeholder="DD/MM/YYYY" required="required" data-validation-required-message="Mohon pilih tanggal keberangkatan Anda"/>
+                                        <p class="help-block text-danger"></p>
+                                    </div>
+                                </div>
+                                <div class="control-group">
+                                    <label>Permintaan Khusus (Opsional)</label>
+                                    <input type="text" class="form-control" id="request" placeholder="Cth. Kamar bebas asap rokok, kasur tambahan, lantai atas..." required="required" data-validation-required-message="Mohon isi permintaan khusus Anda" />
+                                    <p class="help-block text-danger"></p>
+                                </div>
+                                <div class="button"><button type="submit" id="bookingButton">Konfirmasi Reservasi</button></div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Booking Section End -->
+        
+        <!-- Footer Section Start -->
+        <div id="footer">
+            <div class="container">
+                <div class="row">
+                    <div class="col-12">
+                        <div class="social">
+                            <a href="#" aria-label="Instagram Royal Hotel"><i class="fa fa-instagram"></i></a>
+                            <a href="#" aria-label="Twitter Royal Hotel"><i class="fa fa-twitter"></i></a>
+                            <a href="#" aria-label="Facebook Royal Hotel"><i class="fa fa-facebook-f"></i></a>
+                        </div>
+                    </div>
+                    <div class="col-12">
+                        <p>Hak Cipta &#169; 2026 <a href="index.html">Royal Hotel</a>. Seluruh Hak Dilindungi.</p>
+                        
+                        <p>Desain Antarmuka oleh <a href="https://CTK.Media">CTK.Media</a></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Footer Section End -->
+        <a href="tel:+6281123456789" class="floating-contact" aria-label="Hubungi Kami">
+            <i class="fa fa-phone"></i>
+        </a>
+        <a href="#" class="back-to-top"><i class="fa fa-chevron-up"></i></a>
+
+        <!-- Vendor JavaScript File -->
+        <script src="vendor/jquery/jquery.min.js"></script>
+        <script src="vendor/jquery/jquery-migrate.min.js"></script>
+        <script src="vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+        <script src="vendor/easing/easing.min.js"></script>
+        <script src="vendor/stickyjs/sticky.js"></script>
+        <script src="vendor/superfish/hoverIntent.js"></script>
+        <script src="vendor/superfish/superfish.min.js"></script>
+        <script src="vendor/wow/wow.min.js"></script>
+        <script src="vendor/slick/slick.min.js"></script>
+        <script src="vendor/tempusdominus/js/moment.min.js"></script>
+        <script src="vendor/tempusdominus/js/moment-timezone.min.js"></script>
+        <script src="vendor/tempusdominus/js/tempusdominus-bootstrap-4.min.js"></script>
+        
+        <!-- Booking Javascript File -->
+        <script src="js/booking.js"></script>
+        <script src="js/jqBootstrapValidation.min.js"></script>
+  
+        <!-- Main Javascript File -->
+        <script src="js/main.js"></script>
+    </body>
+</html>

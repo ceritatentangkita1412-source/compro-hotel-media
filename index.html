@@ -1,0 +1,671 @@
+<!DOCTYPE html>
+<html lang="id">
+    <head>
+        <meta charset="utf-8">
+        <title>ROYAL HOTEL | Menyempurnakan Kenyamanan & Kemewahan</title>
+        <meta content="width=device-width, initial-scale=1.0" name="viewport">
+        <meta content="hotel mewah, penginapan nyaman, reservasi hotel, royal hotel" name="keywords">
+        <meta content="Nikmati perpaduan harmonis antara desain kontemporer dan keramah-tamahan yang tulus di Royal Hotel. Pesan kamar Anda sekarang." name="description">
+
+        <link href="img/favicon.ico" rel="icon">
+        <link href="img/apple-favicon.png" rel="apple-touch-icon">
+
+        <link href="https://fonts.googleapis.com/css?family=Montserrat:100,200,300,400,500,600,700,800,900" rel="stylesheet"> 
+
+        <link href="vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+        <link href="vendor/font-awesome/css/font-awesome.min.css" rel="stylesheet">
+        <link href="vendor/animate/animate.min.css" rel="stylesheet">
+        <link href="vendor/slick/slick.css" rel="stylesheet">
+        <link href="vendor/slick/slick-theme.css" rel="stylesheet">
+        <link href="vendor/tempusdominus/css/tempusdominus-bootstrap-4.min.css" rel="stylesheet" />
+
+        <link href="css/hover-style.css" rel="stylesheet">
+        <link href="css/style.css" rel="stylesheet">
+    </head>
+
+    <!-- Header Section Start -->
+    <body>
+        <header id="header">
+            <a href="index.html" class="logo"><img src="img/logo.jpg" alt="Logo Royal Hotel"></a>
+            <div class="phone"><i class="fa fa-phone"></i>+62 811 2345 6789</div>
+            <div class="mobile-menu-btn"><i class="fa fa-bars"></i></div>
+            <nav class="main-menu top-menu">
+                <ul>
+                    <li class="active"><a href="index.html">Beranda</a></li>
+                    <li><a href="about.html">Tentang Kami</a></li>
+                    <li><a href="room.html">Kamar & Suite</a></li>
+                    <li><a href="amenities.html">Fasilitas</a></li>
+                    <li><a href="booking.html">Reservasi</a></li>
+                    <li><a href="login.html">Masuk / Daftar</a></li>
+                    <li><a href="contact.html">Hubungi Kami</a></li>
+                </ul>
+            </nav>
+        </header>
+        <div id="headerSlider" class="carousel slide" data-ride="carousel">
+            <ol class="carousel-indicators">
+                <li data-target="#headerSlider" data-slide-to="0" class="active"></li>
+                <li data-target="#headerSlider" data-slide-to="1"></li>
+                <li data-target="#headerSlider" data-slide-to="2"></li>
+            </ol>
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img src="img/slider/header-slider-1.jpg" alt="Fasad Bangunan Royal Hotel">
+                    <div class="carousel-caption">
+                        <h1 class="animated fadeInRight">Kenyamanan Tak Tertandingi</h1>
+                    </div>
+                </div>
+                
+                <div class="carousel-item">
+                    <img src="img/slider/header-slider-2.jpg" alt="Interior Kamar Royal Hotel">
+                    <div class="carousel-caption">
+                        <h1 class="animated fadeInLeft">Pelayanan Kelas Dunia</h1>
+                    </div>
+                </div>
+
+                <div class="carousel-item">
+                    <img src="img/slider/header-slider-3.jpg" alt="Fasilitas Mewah Royal Hotel">
+                    <div class="carousel-caption">
+                        <h1 class="animated fadeInRight">Destinasi Utama Anda</h1>
+                    </div>
+                </div>
+            </div>
+
+            <a class="carousel-control-prev" href="#headerSlider" role="button" data-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="sr-only">Sebelumnya</span>
+            </a>
+            <a class="carousel-control-next" href="#headerSlider" role="button" data-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="sr-only">Selanjutnya</span>
+            </a>
+        </div>
+        <!-- Header Section Start -->
+        
+        <!-- Search Section Start -->
+        <div id="search">
+            <div class="container">
+                <div class="form-row">
+                    <div class="control-group col-md-3">
+                        <label>Check-In</label>
+                        <div class="form-group">
+                            <div class="input-group date" id="date-3" data-target-input="nearest">
+                                <input type="text" class="form-control datetimepicker-input" data-target="#date-3" placeholder="Pilih Tanggal"/>
+                                <div class="input-group-append" data-target="#date-3" data-toggle="datetimepicker">
+                                    <div class="input-group-text"><i class="fa fa-calendar"></i></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="control-group col-md-3">
+                        <label>Check-Out</label>
+                        <div class="form-group">
+                            <div class="input-group date" id="date-4" data-target-input="nearest">
+                                <input type="text" class="form-control datetimepicker-input" data-target="#date-4" placeholder="Pilih Tanggal"/>
+                                <div class="input-group-append" data-target="#date-4" data-toggle="datetimepicker">
+                                    <div class="input-group-text"><i class="fa fa-calendar"></i></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="control-group col-md-3">
+                        <div class="form-row">
+                            <div class="control-group col-md-6">
+                                <label>Dewasa</label>
+                                <select class="custom-select">
+                                    <option selected>0</option>
+                                    <option value="1">1</option>
+                                    <option value="2">2</option>
+                                    <option value="3">3</option>
+                                    <option value="4">4</option>
+                                    <option value="5">5</option>
+                                    <option value="6">6</option>
+                                    <option value="7">7</option>
+                                    <option value="8">8</option>
+                                    <option value="9">9</option>
+                                    <option value="10">10</option>
+                                </select>
+                            </div>
+                            <div class="control-group col-md-6 kid">
+                                <label>Anak-anak</label>
+                                <select class="custom-select">
+                                    <option selected>0</option>
+                                    <option value="1">1</option>
+                                    <option value="2">2</option>
+                                    <option value="3">3</option>
+                                    <option value="4">4</option>
+                                    <option value="5">5</option>
+                                    <option value="6">6</option>
+                                    <option value="7">7</option>
+                                    <option value="8">8</option>
+                                    <option value="9">9</option>
+                                    <option value="10">10</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="control-group col-md-3">
+                        <button class="btn btn-block">Cari Kamar</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Search Section End -->
+
+        <!-- Welcome Section End -->
+        <div id="welcome">
+            <div class="container">
+                <h3>Selamat Datang di Royal Hotel</h3>
+                <p>Berdiri dengan visi untuk memberikan pengalaman menginap yang tak terlupakan, Royal Hotel bukan sekadar tempat beristirahat. Kami adalah destinasi di mana kenyamanan bertemu dengan efisiensi. Nikmati pelayanan yang dipersonalisasi dan fasilitas kelas dunia yang dirancang khusus untuk memastikan Anda merasa seperti di rumah sendiri, dengan sentuhan kemewahan yang melampaui ekspektasi.</p>
+                <a href="booking.html">Pesan Sekarang</a>
+            </div>
+        </div>
+        <!-- Welcome Section End -->
+        
+        <!-- Amenities Section Start -->
+        <div id="amenities" class="home-amenities">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Fasilitas & Layanan</h2>
+                    <p>
+                        Kami menyediakan berbagai fasilitas premium untuk memastikan kenyamanan dan produktivitas Anda selama menginap, dirancang dengan standar kualitas dan efisiensi terbaik.
+                    </p>
+                </div>
+                <div class="row">
+                    <div class="col-md-3 col-sm-6 icons">
+                        <i class="icon icon-2"></i>
+                        <h3>Penyejuk Udara</h3>
+                        <p>Suhu ruangan yang dapat disesuaikan secara personal untuk kenyamanan istirahat maksimal Anda.</p>
+                    </div>
+                    <div class="col-md-3 col-sm-6 icons">
+                        <i class="icon icon-3"></i>
+                        <h3>Bathtub Mewah</h3>
+                        <p>Nikmati momen relaksasi mendalam setelah aktivitas padat dengan fasilitas bak mandi premium kami.</p>
+                    </div>
+                    <div class="col-md-3 col-sm-6 icons">
+                        <i class="icon icon-4"></i>
+                        <h3>Pancuran Air Panas</h3>
+                        <p>Pancuran bertekanan stabil dengan suhu yang dapat disesuaikan untuk menyegarkan kembali tubuh Anda.</p>
+                    </div>
+                    <div class="col-md-3 col-sm-6 icons">
+                        <i class="icon icon-6"></i>
+                        <h3>Smart TV</h3>
+                        <p>Akses hiburan tanpa batas dengan kualitas gambar HD dan puluhan saluran internasional pilihan.</p>
+                    </div>
+                    <div class="col-md-3 col-sm-6 icons">
+                        <i class="icon icon-7"></i>
+                        <h3>WiFi Kecepatan Tinggi</h3>
+                        <p>Koneksi internet nirkabel yang stabil dan aman untuk mendukung produktivitas bisnis Anda.</p>
+                    </div>
+                    <div class="col-md-3 col-sm-6 icons">
+                        <i class="icon icon-8"></i>
+                        <h3>Telepon Langsung</h3>
+                        <p>Akses komunikasi cepat 24/7 ke layanan kamar, resepsionis, maupun panggilan eksternal.</p>
+                    </div>
+                    <div class="col-md-3 col-sm-6 icons">
+                        <i class="icon icon-9"></i>
+                        <h3>Mini Bar</h3>
+                        <p>Pilihan camilan dan minuman segar berkualitas yang selalu tersedia langsung di kamar Anda.</p>
+                    </div>
+                    <div class="col-md-3 col-sm-6 icons">
+                        <i class="icon icon-10"></i>
+                        <h3>Dapur Mini</h3>
+                        <p>Fasilitas *pantry* modern dan efisien untuk fleksibilitas kebutuhan gaya hidup personal Anda.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Amenities Section Start -->
+        
+        <!-- Room Section Start -->
+        <div id="rooms">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Kamar & Suite Kami</h2>
+                    <p>
+                        Setiap ruang di Royal Hotel dirancang dengan perpaduan keanggunan kontemporer dan fungsionalitas tinggi. Kami memastikan tata kelola privasi yang ketat dan kebersihan paripurna untuk ketenangan istirahat Anda.
+                    </p>
+                </div>
+                <div class="row">
+                    <div class="col-md-12">
+                        <div class="row">
+                            <div class="col-md-3">
+                                <div class="room-img">
+                                    <div class="box12">
+                                        <img src="img/room/room-1.jpg" alt="Kamar Standard Single Royal Hotel">
+                                        <div class="box-content">
+                                            <h3 class="title">Standard Single</h3>
+                                            <ul class="icon">
+                                                <li><a href="#" data-toggle="modal" data-target="#modal-id"><i class="fa fa-link"></i></a></li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="room-des">
+                                    <h3><a href="#" data-toggle="modal" data-target="#modal-id">Standard Single</a></h3>
+                                    <p>Pilihan cerdas dan efisien bagi pelancong bisnis. Menawarkan ruang kerja ergonomis dan fasilitas esensial lengkap untuk mendukung produktivitas Anda.</p>
+                                    <ul class="room-size">
+                                        <li><i class="fa fa-arrow-right"></i>Ukuran: 24 m² </li>
+                                        <li><i class="fa fa-arrow-right"></i>Tipe Kasur: 1 Kasur Single </li>
+                                    </ul>
+                                    <ul class="room-icon">
+                                        <li class="icon-1"></li>
+                                        <li class="icon-2"></li>
+                                        <li class="icon-3"></li>
+                                        <li class="icon-4"></li>
+                                        <li class="icon-5"></li>
+                                        <li class="icon-6"></li>
+                                        <li class="icon-7"></li>
+                                        <li class="icon-8"></li>
+                                        <li class="icon-9"></li>
+                                        <li class="icon-10"></li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="col-md-3">
+                                <div class="room-rate">
+                                    <h3>Mulai Dari</h3>
+                                    <h1>Rp 500 Ribu</h1>
+                                    <a href="booking.html">Pesan Sekarang</a>
+                                </div>
+                            </div>
+                        </div>
+                        <hr>
+                    </div>
+                    
+                    <div class="col-md-12">
+                        <div class="row">
+                            <div class="col-md-3">
+                                <div class="room-img">
+                                    <div class="box12">
+                                        <img src="img/room/room-2.jpg" alt="Kamar Standard Double Royal Hotel">
+                                        <div class="box-content">
+                                            <h3 class="title">Standard Double</h3>
+                                            <ul class="icon">
+                                                <li><a href="#" data-toggle="modal" data-target="#modal-id"><i class="fa fa-link"></i></a></li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="room-des">
+                                    <h3><a href="#" data-toggle="modal" data-target="#modal-id">Standard Double</a></h3>
+                                    <p>Ruang istirahat yang lebih luas, ideal untuk pasangan atau tamu korporat yang menginginkan kenyamanan ekstra setelah hari yang panjang.</p>
+                                    <ul class="room-size">
+                                        <li><i class="fa fa-arrow-right"></i>Ukuran: 32 m² </li>
+                                        <li><i class="fa fa-arrow-right"></i>Tipe Kasur: 1 Kasur Double (Queen) </li>
+                                    </ul>
+                                    <ul class="room-icon">
+                                        <li class="icon-1"></li>
+                                        <li class="icon-2"></li>
+                                        <li class="icon-3"></li>
+                                        <li class="icon-4"></li>
+                                        <li class="icon-5"></li>
+                                        <li class="icon-6"></li>
+                                        <li class="icon-7"></li>
+                                        <li class="icon-8"></li>
+                                        <li class="icon-9"></li>
+                                        <li class="icon-10"></li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="col-md-3">
+                                <div class="room-rate">
+                                    <h3>Mulai Dari</h3>
+                                    <h1>Rp 700 Ribu</h1>
+                                    <a href="booking.html">Pesan Sekarang</a>
+                                </div>
+                            </div>
+                        </div>
+                        <hr>
+                    </div>
+                    
+                    <div class="col-md-12">
+                        <div class="row">
+                            <div class="col-md-3">
+                                <div class="room-img">
+                                    <div class="box12">
+                                        <img src="img/room/room-3.jpg" alt="Kamar Premium Single Royal Hotel">
+                                        <div class="box-content">
+                                            <h3 class="title">Premium Single</h3>
+                                            <ul class="icon">
+                                                <li><a href="#" data-toggle="modal" data-target="#modal-id"><i class="fa fa-link"></i></a></li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="room-des">
+                                    <h3><a href="#" data-toggle="modal" data-target="#modal-id">Premium Single</a></h3>
+                                    <p>Tingkatkan pengalaman menginap Anda dengan interior elegan, amenitas premium, serta akses eksklusif ke layanan prioritas kami.</p>
+                                    <ul class="room-size">
+                                        <li><i class="fa fa-arrow-right"></i>Ukuran: 28 m² </li>
+                                        <li><i class="fa fa-arrow-right"></i>Tipe Kasur: 1 Kasur Single Premium </li>
+                                    </ul>
+                                    <ul class="room-icon">
+                                        <li class="icon-1"></li>
+                                        <li class="icon-2"></li>
+                                        <li class="icon-3"></li>
+                                        <li class="icon-4"></li>
+                                        <li class="icon-5"></li>
+                                        <li class="icon-6"></li>
+                                        <li class="icon-7"></li>
+                                        <li class="icon-8"></li>
+                                        <li class="icon-9"></li>
+                                        <li class="icon-10"></li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="col-md-3">
+                                <div class="room-rate">
+                                    <h3>Mulai Dari</h3>
+                                    <h1>Rp 1 Jt</h1>
+                                    <a href="booking.html">Pesan Sekarang</a>
+                                </div>
+                            </div>
+                        </div>
+                        <hr>
+                    </div>
+                    
+                    <div class="col-md-12">
+                        <div class="row">
+                            <div class="col-md-3">
+                                <div class="room-img">
+                                    <div class="box12">
+                                        <img src="img/room/room-4.jpg" alt="Kamar Silver Double Royal Hotel">
+                                        <div class="box-content">
+                                            <h3 class="title">Silver Double</h3>
+                                            <ul class="icon">
+                                                <li><a href="#" data-toggle="modal" data-target="#modal-id"><i class="fa fa-link"></i></a></li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="room-des">
+                                    <h3><a href="#" data-toggle="modal" data-target="#modal-id">Silver Double</a></h3>
+                                    <p>Keseimbangan sempurna antara nilai investasi dan kemewahan. Menampilkan perabotan modern dengan pencahayaan hangat untuk relaksasi total.</p>
+                                    <ul class="room-size">
+                                        <li><i class="fa fa-arrow-right"></i>Ukuran: 30 m² </li>
+                                        <li><i class="fa fa-arrow-right"></i>Tipe Kasur: 1 Kasur Double </li>
+                                    </ul>
+                                    <ul class="room-icon">
+                                        <li class="icon-1"></li>
+                                        <li class="icon-2"></li>
+                                        <li class="icon-3"></li>
+                                        <li class="icon-4"></li>
+                                        <li class="icon-5"></li>
+                                        <li class="icon-6"></li>
+                                        <li class="icon-7"></li>
+                                        <li class="icon-8"></li>
+                                        <li class="icon-9"></li>
+                                        <li class="icon-10"></li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="col-md-3">
+                                <div class="room-rate">
+                                    <h3>Mulai Dari</h3>
+                                    <h1>Rp 1,5 Jt</h1>
+                                    <a href="booking.html">Pesan Sekarang</a>
+                                </div>
+                            </div>
+                        </div>
+                        <hr>
+                    </div>
+                    
+                    <div class="col-md-12">
+                        <div class="row">
+                            <div class="col-md-3">
+                                <div class="room-img">
+                                    <div class="box12">
+                                        <img src="img/room/room-5.jpg" alt="Kamar Premium Double Royal Hotel">
+                                        <div class="box-content">
+                                            <h3 class="title">Premium Double</h3>
+                                            <ul class="icon">
+                                                <li><a href="#" data-toggle="modal" data-target="#modal-id"><i class="fa fa-link"></i></a></li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="room-des">
+                                    <h3><a href="#" data-toggle="modal" data-target="#modal-id">Premium Double</a></h3>
+                                    <p>Kelas eksklusif dengan tata ruang paling lega. Dirancang khusus untuk memanjakan Anda dalam kemewahan absolut dan standar pelayanan tertinggi kami.</p>
+                                    <ul class="room-size">
+                                        <li><i class="fa fa-arrow-right"></i>Ukuran: 42 m² </li>
+                                        <li><i class="fa fa-arrow-right"></i>Tipe Kasur: 1 Kasur King Size </li>
+                                    </ul>
+                                    <ul class="room-icon">
+                                        <li class="icon-1"></li>
+                                        <li class="icon-2"></li>
+                                        <li class="icon-3"></li>
+                                        <li class="icon-4"></li>
+                                        <li class="icon-5"></li>
+                                        <li class="icon-6"></li>
+                                        <li class="icon-7"></li>
+                                        <li class="icon-8"></li>
+                                        <li class="icon-9"></li>
+                                        <li class="icon-10"></li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="col-md-3">
+                                <div class="room-rate">
+                                    <h3>Mulai Dari</h3>
+                                    <h1>Rp 2 Jt</h1>
+                                    <a href="booking.html">Pesan Sekarang</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Room Section End -->
+        
+        <!-- Modal for Room Section Start -->
+        <div id="modal-id" class="modal fade" tabindex="-1" role="dialog">
+            <div class="modal-dialog modal-lg">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <button type="button" class="close" data-dismiss="modal">&times;</button>
+                    </div>
+                    <div class="modal-body">
+                        <div class="row">
+                            <div class="col-12">
+                                <div class="port-slider">
+                                    <div><img src="img/room-slider/room-1.jpg" alt="Galeri Kamar Royal Hotel 1"></div>
+                                    <div><img src="img/room-slider/room-2.jpg" alt="Galeri Kamar Royal Hotel 2"></div>
+                                    <div><img src="img/room-slider/room-3.jpg" alt="Galeri Kamar Royal Hotel 3"></div>
+                                    <div><img src="img/room-slider/room-4.jpg" alt="Galeri Kamar Royal Hotel 4"></div>
+                                    <div><img src="img/room-slider/room-5.jpg" alt="Galeri Kamar Royal Hotel 5"></div>
+                                    <div><img src="img/room-slider/room-6.jpg" alt="Galeri Kamar Royal Hotel 6"></div>
+                                </div>
+                                <div class="port-slider-nav">
+                                    <div><img src="img/room-slider/room-1.jpg" alt="Thumbnail Kamar 1"></div>
+                                    <div><img src="img/room-slider/room-2.jpg" alt="Thumbnail Kamar 2"></div>
+                                    <div><img src="img/room-slider/room-3.jpg" alt="Thumbnail Kamar 3"></div>
+                                    <div><img src="img/room-slider/room-4.jpg" alt="Thumbnail Kamar 4"></div>
+                                    <div><img src="img/room-slider/room-5.jpg" alt="Thumbnail Kamar 5"></div>
+                                    <div><img src="img/room-slider/room-6.jpg" alt="Thumbnail Kamar 6"></div>
+                                </div>
+                            </div>
+                            <div class="col-12">
+                                <h2>Detail Kamar & Pengalaman Menginap</h2>
+                                <p>
+                                    Nikmati perpaduan sempurna antara desain interior kontemporer dan kenyamanan fungsional. Setiap kamar kami dirancang dengan tata letak yang efisien, dilengkapi tempat tidur premium untuk memastikan kualitas istirahat Anda, serta pencahayaan yang dapat disesuaikan dengan suasana hati. Dengan sistem keamanan pintu terintegrasi dan privasi yang terjamin, kami menghadirkan ruang personal yang aman dan nyaman, baik untuk kebutuhan perjalanan bisnis maupun liburan Anda.
+                                </p>
+                                <div class="modal-link">
+                                    <a href="booking.html">Pesan Sekarang</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Modal for Room Section End -->
+        
+        <!-- Subscribe Section Start -->
+        <div id="subscribe">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Dapatkan Penawaran Spesial</h2>
+                    <p>
+                        Bergabunglah dengan buletin eksklusif kami. Dapatkan informasi terbaru mengenai promo kamar, harga korporasi khusus, dan berbagai penawaran menarik lainnya langsung di kotak masuk Anda. Kami senantiasa mematuhi protokol tata kelola data untuk menjamin kerahasiaan dan keamanan email Anda.
+                    </p>
+                </div>
+                <div class="row">
+                    <div class="col-12">
+                        <div class="subscribe-form">
+                            <form>
+                                <input type="email" required="required" placeholder="Masukkan alamat email Anda di sini" />
+                                <button>Berlangganan</button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Subscribe Section End -->
+        
+        <!-- Booking Section Start -->
+        <div id="booking">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Reservasi Kamar</h2>
+                    <p>
+                        Proses reservasi di Royal Hotel dirancang untuk memberikan kemudahan dan efisiensi waktu Anda. Kami menjamin kerahasiaan data pribadi Anda melalui sistem infrastruktur digital yang aman dan terpercaya. Silakan lengkapi detail perjalanan Anda di bawah ini.
+                    </p>
+                </div>
+                <div class="row">
+                    <div class="col-12">
+                        <div class="booking-form">
+                            <div id="success"></div>
+                            <form name="sentMessage" id="bookingForm" novalidate="novalidate">
+                                <div class="form-row">
+                                    <div class="control-group col-sm-6">
+                                        <label>Nama Depan</label>
+                                        <input type="text" class="form-control" id="fname" placeholder="Cth. Budi" required="required" data-validation-required-message="Mohon masukkan nama depan Anda" />
+                                        <p class="help-block text-danger"></p>
+                                    </div>
+                                    <div class="control-group col-sm-6">
+                                        <label>Nama Belakang</label>
+                                        <input type="text" class="form-control" id="lname" placeholder="Cth. Santoso" required="required" data-validation-required-message="Mohon masukkan nama belakang Anda" />
+                                        <p class="help-block text-danger"></p>
+                                    </div>
+                                </div>
+                                <div class="form-row">
+                                    <div class="control-group col-sm-6">
+                                        <label>Nomor Handphone / WhatsApp</label>
+                                        <input type="text" class="form-control" id="mobile" placeholder="Cth. +62 811 2345 6789" required="required" data-validation-required-message="Mohon masukkan nomor telepon aktif Anda" />
+                                        <p class="help-block text-danger"></p>
+                                    </div>
+                                    <div class="control-group col-sm-6">
+                                        <label>Email Terdaftar</label>
+                                        <input type="email" class="form-control" id="email" placeholder="Cth. nama@email.com" required="required" data-validation-required-message="Mohon masukkan alamat email Anda" />
+                                        <p class="help-block text-danger"></p>
+                                    </div>
+                                </div>
+                                <div class="form-row">
+                                    <div class="control-group col-sm-6">
+                                        <label>Tanggal Check-In</label>
+                                        <input type="text" class="form-control datetimepicker-input" id="date-1" data-toggle="datetimepicker" data-target="#date-1" placeholder="DD/MM/YYYY" required="required" data-validation-required-message="Mohon pilih tanggal kedatangan Anda"/>
+                                        <p class="help-block text-danger"></p>
+                                    </div>
+                                    <div class="control-group col-sm-6">
+                                        <label>Tanggal Check-Out</label>
+                                        <input type="text" class="form-control datetimepicker-input" id="date-2" data-toggle="datetimepicker" data-target="#date-2" placeholder="DD/MM/YYYY" required="required" data-validation-required-message="Mohon pilih tanggal keberangkatan Anda"/>
+                                        <p class="help-block text-danger"></p>
+                                    </div>
+                                </div>
+                                <div class="control-group">
+                                    <label>Permintaan Khusus (Opsional)</label>
+                                    <input type="text" class="form-control" id="request" placeholder="Cth. Kamar bebas asap rokok, kasur tambahan, lantai atas..." required="required" data-validation-required-message="Mohon isi permintaan khusus Anda" />
+                                    <p class="help-block text-danger"></p>
+                                </div>
+                                <div class="button"><button type="submit" id="bookingButton">Konfirmasi Reservasi</button></div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Booking Section End -->
+        
+        <!-- Call Section Start -->
+        <div id="call-us">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Layanan Pelanggan Terpadu</h2>
+                    <p>
+                        Tim operasional kami siap mendampingi kebutuhan perjalanan Anda kapan saja. Mulai dari informasi ketersediaan kamar, penyesuaian jadwal reservasi, hingga konsultasi paket acara dan harga khusus korporat. Kami mengutamakan kecepatan respons dan keakuratan informasi demi kelancaran dan efisiensi agenda Anda.
+                    </p>
+                </div>
+                <div class="row">
+                    <div class="col-12">
+                        <a href="tel:+6281123456789">+62 811 2345 6789</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Call Section End -->
+        
+        <!-- Footer Section Start -->
+        <div id="footer">
+            <div class="container">
+                <div class="row">
+                    <div class="col-12">
+                        <div class="social">
+                            <a href="#" aria-label="Instagram Royal Hotel"><i class="fa fa-instagram"></i></a>
+                            <a href="#" aria-label="Twitter Royal Hotel"><i class="fa fa-twitter"></i></a>
+                            <a href="#" aria-label="Facebook Royal Hotel"><i class="fa fa-facebook-f"></i></a>
+                        </div>
+                    </div>
+                    <div class="col-12">
+                        <p>Hak Cipta &#169; 2026 <a href="index.html">Royal Hotel</a>. Seluruh Hak Dilindungi.</p>
+                        
+                        <p>Desain Antarmuka oleh <a href="https://CTK.Media">CTK.Media</a></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Footer Section End -->
+        <a href="tel:+6281123456789" class="floating-contact" aria-label="Hubungi Kami">
+            <i class="fa fa-phone"></i>
+        </a>
+        <a href="#" class="back-to-top"><i class="fa fa-chevron-up"></i></a>
+        
+        <!-- Vendor JavaScript File -->
+        <script src="vendor/jquery/jquery.min.js"></script>
+        <script src="vendor/jquery/jquery-migrate.min.js"></script>
+        <script src="vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+        <script src="vendor/easing/easing.min.js"></script>
+        <script src="vendor/stickyjs/sticky.js"></script>
+        <script src="vendor/superfish/hoverIntent.js"></script>
+        <script src="vendor/superfish/superfish.min.js"></script>
+        <script src="vendor/wow/wow.min.js"></script>
+        <script src="vendor/slick/slick.min.js"></script>
+        <script src="vendor/tempusdominus/js/moment.min.js"></script>
+        <script src="vendor/tempusdominus/js/moment-timezone.min.js"></script>
+        <script src="vendor/tempusdominus/js/tempusdominus-bootstrap-4.min.js"></script>
+        
+        <!-- Booking Javascript File -->
+        <script src="js/booking.js"></script>
+        <script src="js/jqBootstrapValidation.min.js"></script>
+  
+        <!-- Main Javascript File -->
+        <script src="js/main.js"></script>
+    </body>
+</html>
